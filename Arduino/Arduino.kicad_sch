@@ -1248,6 +1248,142 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -3260,6 +3396,142 @@
 		(color 0 0 0 0)
 		(uuid "f8275eb1-50a0-4e39-8cd7-137811531d65")
 	)
+	(no_connect
+		(at 193.04 68.58)
+		(uuid "0bd7cc89-208f-44bb-9355-a2ffd37dce5e")
+	)
+	(no_connect
+		(at 193.04 88.9)
+		(uuid "14a795f4-a928-4430-ab94-2964a8f56e5b")
+	)
+	(no_connect
+		(at 99.06 67.31)
+		(uuid "17d97956-366f-46d7-b956-f797bded090f")
+	)
+	(no_connect
+		(at 99.06 107.95)
+		(uuid "1fbbf2ad-ef92-4761-be07-02f9155d67be")
+	)
+	(no_connect
+		(at 193.04 83.82)
+		(uuid "336baf5b-c80d-4459-8669-9798bc7a2675")
+	)
+	(no_connect
+		(at 193.04 66.04)
+		(uuid "35d3cca9-da95-416b-83c9-59c21c6d852c")
+	)
+	(no_connect
+		(at 162.56 55.88)
+		(uuid "44a5998b-c811-42ea-8f2e-318c8b48f7c7")
+	)
+	(no_connect
+		(at 193.04 60.96)
+		(uuid "4f1c8efe-6954-4240-9d13-d3ff0cd27235")
+	)
+	(no_connect
+		(at 193.04 81.28)
+		(uuid "5034e573-ba87-4d66-a299-67e4fd4857fc")
+	)
+	(no_connect
+		(at 193.04 86.36)
+		(uuid "5bdbfb2d-8db2-4402-a184-beccc8943860")
+	)
+	(no_connect
+		(at 99.06 74.93)
+		(uuid "65d3172a-22d6-4a2a-940b-07600dd70211")
+	)
+	(no_connect
+		(at 193.04 101.6)
+		(uuid "675000fa-e3b9-4b8a-bd8c-65c5e2e56c8d")
+	)
+	(no_connect
+		(at 99.06 64.77)
+		(uuid "6a59564c-4cfe-4761-aaf2-b9dce3b95c95")
+	)
+	(no_connect
+		(at 193.04 78.74)
+		(uuid "6aed126b-e568-4635-975c-ce0deca5bb93")
+	)
+	(no_connect
+		(at 99.06 69.85)
+		(uuid "6b9b443a-b488-490a-a4d3-0234b0aedccf")
+	)
+	(no_connect
+		(at 99.06 92.71)
+		(uuid "6f9af95b-b825-43ce-836d-69f526331f67")
+	)
+	(no_connect
+		(at 193.04 63.5)
+		(uuid "7024f73f-f971-482a-8755-5261afd3229b")
+	)
+	(no_connect
+		(at 146.05 74.93)
+		(uuid "715731cf-6969-43e5-9f2a-f80eaa3f27b0")
+	)
+	(no_connect
+		(at 99.06 62.23)
+		(uuid "7b65c124-57b2-496c-9b93-9160e162c564")
+	)
+	(no_connect
+		(at 99.06 82.55)
+		(uuid "7b986bf9-600e-4192-af5d-ff4ae72d57d9")
+	)
+	(no_connect
+		(at 99.06 85.09)
+		(uuid "7dae86f1-639f-4b8a-8db4-ebe9abd227ff")
+	)
+	(no_connect
+		(at 193.04 99.06)
+		(uuid "83266bab-6be1-4eda-b5e1-c0d3112e1669")
+	)
+	(no_connect
+		(at 193.04 104.14)
+		(uuid "88b5a2e1-8dd9-4178-8774-0c85ff213468")
+	)
+	(no_connect
+		(at 193.04 58.42)
+		(uuid "97b38f3e-e8c6-41fc-9d91-a1dc43a08069")
+	)
+	(no_connect
+		(at 193.04 93.98)
+		(uuid "a796e277-b479-4e02-ac4d-521235bcc992")
+	)
+	(no_connect
+		(at 193.04 91.44)
+		(uuid "b0d28ee2-fe8d-4b62-909c-23bfb3872cc9")
+	)
+	(no_connect
+		(at 99.06 105.41)
+		(uuid "b28ea973-623f-4aea-a80d-ddc087ffbf29")
+	)
+	(no_connect
+		(at 99.06 90.17)
+		(uuid "b446199c-e859-474a-aab2-aa54af403b3f")
+	)
+	(no_connect
+		(at 99.06 77.47)
+		(uuid "b7b94b6c-b600-4ecd-97db-5a305c5282ed")
+	)
+	(no_connect
+		(at 146.05 77.47)
+		(uuid "c388abaf-154b-4ec3-8676-a8935a2d6c99")
+	)
+	(no_connect
+		(at 99.06 97.79)
+		(uuid "c573a8d4-7098-43c0-9839-ccd068d0f1e6")
+	)
+	(no_connect
+		(at 193.04 55.88)
+		(uuid "dfb96906-0625-47d1-a6d9-707a05800009")
+	)
+	(no_connect
+		(at 180.34 48.26)
+		(uuid "e819d12d-28cd-4624-bcc7-89b8753d5b63")
+	)
+	(no_connect
+		(at 99.06 100.33)
+		(uuid "fd13ecbb-5239-44ac-9ad3-36164c052225")
+	)
 	(wire
 		(pts
 			(xy 125.73 74.93) (xy 121.92 74.93)
@@ -3572,6 +3844,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 62.23) (xy 54.61 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad80719f-3f24-4306-b3fd-97f212d00ee7")
+	)
+	(wire
+		(pts
 			(xy 83.82 118.11) (xy 83.82 134.62)
 		)
 		(stroke
@@ -3692,7 +3974,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 39.37) (xy 54.61 69.85)
+			(xy 54.61 39.37) (xy 54.61 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5270,6 +5552,76 @@
 			(project "Arduino"
 				(path "/0376869b-df80-4bfb-a94d-68dcdea25849"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 54.61 58.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7294b4f-8c32-4638-8c53-9e7796c6383d")
+		(property "Reference" "F1"
+			(at 57.15 57.1499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fuse"
+			(at 57.15 59.6899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_0402_1005Metric"
+			(at 52.832 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 54.61 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 54.61 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f9303ab4-3315-41a0-90e6-90a31e64e319")
+		)
+		(pin "2"
+			(uuid "3fb3d720-3c89-4b78-a89b-d8ded7d36c77")
+		)
+		(instances
+			(project ""
+				(path "/0376869b-df80-4bfb-a94d-68dcdea25849"
+					(reference "F1")
 					(unit 1)
 				)
 			)

@@ -113,6 +113,7 @@
 	(net 33 "Net-(C3-Pad2)")
 	(net 34 "Net-(R3-Pad2)")
 	(net 35 "Net-(R5-Pad2)")
+	(net 36 "Net-(C4-Pad2)")
 	(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "09191c58-b00c-469e-8b7b-4a5c243b58b9")
@@ -1441,7 +1442,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 23 "+5V")
+			(net 36 "Net-(C4-Pad2)")
 			(pintype "input")
 			(uuid "5699dc5a-8909-4ccc-9cdc-a21106c5f5db")
 		)
@@ -3006,6 +3007,185 @@
 			)
 		)
 	)
+	(footprint "Fuse:Fuse_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "63e8ba7c-d2a0-4687-9eb5-6ee51ce93246")
+		(at 89.015 46)
+		(descr "Fuse SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
+		(tags "fuse")
+		(property "Reference" "F1"
+			(at 0 -1.17 0)
+			(layer "F.SilkS")
+			(uuid "e13afebf-3b58-4fc3-aaec-4dd4a30c8e5f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at 0 1.17 0)
+			(layer "F.Fab")
+			(uuid "5611c198-d529-4176-b6c9-c26d6140c36d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6357e77b-44c1-44b9-91f1-61be76e973ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a19a843-f204-4760-8cc2-c0a77311c999")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "*Fuse*")
+		(path "/e7294b4f-8c32-4638-8c53-9e7796c6383d")
+		(sheetname "/")
+		(sheetfile "Arduino.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -0.93 -0.47)
+			(end 0.93 -0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "43f0731d-ae8f-4a42-b51e-5ef6f3fe4961")
+		)
+		(fp_line
+			(start -0.93 0.47)
+			(end -0.93 -0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a9de5313-f198-4fdb-be0a-e3cc41678c4d")
+		)
+		(fp_line
+			(start 0.93 -0.47)
+			(end 0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "eee9f946-c73b-4e6c-8679-08e2fa88b4bc")
+		)
+		(fp_line
+			(start 0.93 0.47)
+			(end -0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "129e4b60-921a-403d-bf55-85d7d172d5b0")
+		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "aeff2f72-61aa-4172-9213-4a337a732cbf")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "36e7682f-f752-4b2c-b7a3-37dc16dc7e3e")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "94957825-16e3-4c57-895c-d47dc1c8b66c")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "282f78c1-8495-4d31-aa6a-753cb76a21b3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "80c634a3-d65b-4390-b1be-dc7036904104")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.485 0)
+			(size 0.59 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net 23 "+5V")
+			(pintype "passive")
+			(uuid "59bb92db-c131-46b1-a835-f328a898498f")
+		)
+		(pad "2" smd roundrect
+			(at 0.485 0)
+			(size 0.59 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net 36 "Net-(C4-Pad2)")
+			(pintype "passive")
+			(uuid "855981d6-8713-4576-a71b-b579d0a93ad2")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Fuse.3dshapes/Fuse_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Crystal:Crystal_Round_D2.0mm_Vertical"
 		(layer "F.Cu")
 		(uuid "675c0c6a-c70f-4952-a09e-d63495820a03")
@@ -3882,7 +4062,7 @@
 			(roundrect_rratio 0.25)
 			(net 32 "unconnected-(U3-PWRGD-Pad5)")
 			(pinfunction "PWRGD")
-			(pintype "open_collector")
+			(pintype "open_collector+no_connect")
 			(uuid "ce848e5c-d519-498b-ab27-63d45b70414e")
 		)
 		(pad "6" smd roundrect
@@ -3892,7 +4072,7 @@
 			(roundrect_rratio 0.25)
 			(net 31 "unconnected-(U3-CDELAY-Pad6)")
 			(pinfunction "CDELAY")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "8ddc59fe-212e-4fe2-8c95-15d120651d8e")
 		)
 		(pad "7" smd roundrect
@@ -5088,7 +5268,7 @@
 			(net 25 "GND")
 			(pinfunction "SHIELD")
 			(pintype "passive")
-			(uuid "95493c04-8691-4d20-8dc4-504b25e74ac0")
+			(uuid "9537ebf4-9393-439b-8c9a-fbd78040107c")
 		)
 		(pad "S1" thru_hole oval
 			(at 4.32 -3 270)
@@ -5100,7 +5280,7 @@
 			(net 25 "GND")
 			(pinfunction "SHIELD")
 			(pintype "passive")
-			(uuid "95493c04-8691-4d20-8dc4-504b25e74ac0")
+			(uuid "164012d2-7015-4b7c-83be-f48c9ab6fae5")
 		)
 		(pad "S1" thru_hole oval
 			(at 4.32 0.8 270)
@@ -5112,7 +5292,7 @@
 			(net 25 "GND")
 			(pinfunction "SHIELD")
 			(pintype "passive")
-			(uuid "95493c04-8691-4d20-8dc4-504b25e74ac0")
+			(uuid "04d6fad5-5f54-4da9-814f-4277268514af")
 		)
 		(embedded_fonts no)
 		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal.step"
